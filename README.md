@@ -60,4 +60,4 @@ Projetos para clientes e produtos próprios. O código é privado e os nomes fic
 **Dados e infra** PostgreSQL · Redis · Supabase · Docker · Vercel · GitHub Actions<br>
 **IA** API do Claude · MCP · agentes e automações
 
-<sub>Aberto a projetos e oportunidades. Fale comigo pelas issues dos repositórios ou pelo LinkedIn.</sub>
+<sub>Aberto a projetos e oportunidades remotas. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/davi-pupp-2a6b01406/).</sub>
